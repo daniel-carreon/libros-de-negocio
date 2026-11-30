@@ -342,29 +342,35 @@ _Dominio público en EE. UU. (1532 a 1928): Maquiavelo, Smith, Franklin, Babbage
 
 _Mentalidad y desarrollo personal, en el orden de la historia (30 nov): la raíz estoica y clásica, los que se hicieron a sí mismos, la mente que crea riqueza, la psicología que entra al juego y la industria moderna. Los títulos que ya vivían en 06, 07, 08 y 13 se apuntan en su INDICE.md, no se mueven._
 
-24 libros · 69.9 MB
+33 libros · 104.8 MB
 
 | Archivo | Formato | Peso |
 |---|---|---|
-| `INDICE.md` | MD | 10 KB |
+| `INDICE.md` | MD | 12 KB |
 | `aristotle-nicomachean-ethics.pdf` | PDF | 1.4 MB |
 | `carnegie-the-gospel-of-wealth.pdf` | PDF | 6.9 MB |
 | `carnegie-the-gospel-of-wealth.txt` | TXT | 464 KB |
 | `covey-the-7-habits-of-highly-effective-people.pdf` | PDF | 1.6 MB |
 | `csikszentmihalyi-flow.pdf` | PDF | 2.3 MB |
+| `duckworth-grit.epub` | EPUB | 1.1 MB |
+| `duhigg-the-power-of-habit.pdf` | PDF | 4.4 MB |
 | `dweck-mindset.pdf` | PDF | 3.0 MB |
 | `emerson-self-reliance.pdf` | PDF | 2.5 MB |
 | `epictetus-enchiridion.pdf` | PDF | 5.1 MB |
 | `frankl-mans-search-for-meaning.pdf` | PDF | 765 KB |
 | `holiday-the-obstacle-is-the-way.pdf` | PDF | 5.5 MB |
+| `keller-the-one-thing.pdf` | PDF | 6.5 MB |
 | `kiyosaki-rich-dad-poor-dad.pdf` | PDF | 804 KB |
 | `maltz-psycho-cybernetics.pdf` | PDF | 1.2 MB |
+| `mandino-the-greatest-salesman-in-the-world.pdf` | PDF | 6.4 MB |
 | `marcus-aurelius-meditations.epub` | EPUB | 531 KB |
 | `marcus-aurelius-meditations.pdf` | PDF | 10.7 MB |
 | `marcus-aurelius-meditations.txt` | TXT | 369 KB |
 | `maslow-motivation-and-personality.pdf` | PDF | 8.0 MB |
+| `mckeown-essentialism.epub` | EPUB | 1.6 MB |
 | `nightingale-the-strangest-secret.epub` | EPUB | 361 KB |
 | `peale-the-power-of-positive-thinking.pdf` | PDF | 314 KB |
+| `pressfield-the-war-of-art.pdf` | PDF | 430 KB |
 | `robbins-awaken-the-giant-within.epub` | EPUB | 676 KB |
 | `robbins-unlimited-power.pdf` | PDF | 716 KB |
 | `rohn-five-major-pieces-of-the-life-puzzle.pdf` | PDF | 1.6 MB |
@@ -373,9 +379,12 @@ _Mentalidad y desarrollo personal, en el orden de la historia (30 nov): la raíz
 | `thoreau-walden.epub` | EPUB | 949 KB |
 | `tracy-eat-that-frog.pdf` | PDF | 8.2 MB |
 | `wattles-the-science-of-getting-rich.epub` | EPUB | 85 KB |
+| `willink-discipline-equals-freedom.epub` | EPUB | 10.6 MB |
+| `willink-extreme-ownership.epub` | EPUB | 2.6 MB |
+| `ziglar-see-you-at-the-top.epub` | EPUB | 1.3 MB |
 
 ## Resumen
 
-- **201 libros** en 14 estantes.
-- **1031.7 MB** en total (sin el zip de libro+audio de 477 MB).
+- **210 libros** en 14 estantes.
+- **1066.6 MB** en total (sin el zip de libro+audio de 477 MB).
 - Los archivos que Arbrain entrega en la app son otros: `entregados/`.

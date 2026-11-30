@@ -4,7 +4,8 @@
 > lista de 44 títulos en seis eras que armó ese día. No es lista de lectura: es la galería de
 > conversación del 4 nov, ahora con su propia repisa. Levy los abre cuando la conversación lo pide.
 > **Los que ya vivían en otro estante no se movieron**: aquí se apuntan con su ruta, para no romper
-> las fichas ni el índice de la biblioteca. Los 23 que sí faltaban entraron aquí el 30 nov.
+> las fichas ni el índice de la biblioteca. Los 23 que sí faltaban entraron aquí el 30 nov, y esa
+> misma mañana otros nueve que pidió aparte (la segunda tanda, al final).
 >
 > Convención: `autor-titulo.ext`, igual que el resto de la biblioteca. Leyenda: **aquí** = en este
 > estante · **→ ruta** = en su estante original · ❌ = falta.
@@ -67,6 +68,8 @@
 | *Fluir* | Mihaly Csikszentmihalyi | **aquí** · `csikszentmihalyi-flow` |
 | *La auténtica felicidad* | Martin Seligman | **aquí** · `seligman-authentic-happiness` |
 | *¡Tráguese ese sapo!* | Brian Tracy | **aquí** · `tracy-eat-that-frog` |
+| *El vendedor más grande del mundo* | Og Mandino | **aquí** · `mandino-the-greatest-salesman-in-the-world` |
+| *Nos veremos en la cumbre* | Zig Ziglar | **aquí** · `ziglar-see-you-at-the-top` |
 
 ## Sexta era: internet y libertad financiera
 
@@ -83,6 +86,13 @@
 | *Maestría* | Robert Greene | → `08-mente-psicologia/greene-maestria.pdf` |
 | *No me puedes lastimar* | David Goggins | → `08-mente-psicologia/goggins-no-me-puedes-lastimar.pdf` |
 | *El almanaque de Naval* | Eric Jorgenson | → `05-riqueza-inversion/naval-the-almanack.pdf` |
+| *La guerra del arte* | Steven Pressfield | **aquí** · `pressfield-the-war-of-art` |
+| *El poder de los hábitos* | Charles Duhigg | **aquí** · `duhigg-the-power-of-habit` |
+| *Solo una cosa* | Gary Keller | **aquí** · `keller-the-one-thing` (**en español**) |
+| *Esencialismo* | Greg McKeown | **aquí** · `mckeown-essentialism` |
+| *Responsabilidad extrema* | Jocko Willink y Leif Babin | **aquí** · `willink-extreme-ownership` |
+| *Disciplina es libertad* | Jocko Willink | **aquí** · `willink-discipline-equals-freedom` |
+| *Grit* | Angela Duckworth | **aquí** · `duckworth-grit` |
 
 ## Influencia, el foco de hoy
 
@@ -142,12 +152,32 @@ completa de archive.org (Jackson 1906) con su `.txt`.
 | `wattles-the-science-of-getting-rich.epub` | EPUB | archive.org | — |
 | `carnegie-the-gospel-of-wealth.pdf` + `.txt` | PDF · 345 págs + texto | archive.org | *The Gospel of Wealth and Other Timely Essays*; escaneo con OCR |
 
+## La segunda tanda (los 9 del 30 nov, por la mañana)
+
+Daniel los pidió aparte, al revisar que la lista de 44 no dejara nada afuera: el hueco que vio era
+otro, el de los que enseña el método (obrar, enfocarse, persistir). Todos validados por firma, páginas
+y **título dentro del texto**; tres vinieron de archive.org porque el catálogo los tenía rotos o solo
+en escaneos sin capa de texto.
+
+| Archivo | Formato | Origen | Nota de edición |
+|---|---|---|---|
+| `pressfield-the-war-of-art.pdf` | PDF · 159 págs | catálogo | *The War of Art* (2002), edición original |
+| `willink-extreme-ownership.epub` | EPUB · 523 k caract. | archive.org | el catálogo solo traía una guía de estudio (Instaread) |
+| `willink-discipline-equals-freedom.epub` | EPUB · 159 k caract. | archive.org | *Field Manual*; OCR del escaneo, legible (trae las rutinas) |
+| `mckeown-essentialism.epub` | EPUB · 371 k caract. | catálogo | *Essentialism: The Disciplined Pursuit of Less* |
+| `keller-the-one-thing.pdf` | PDF · 163 págs | catálogo | **en español**, Aguilar: *Sólo una cosa*; el inglés que daba el catálogo venía sin portada ni autor |
+| `mandino-the-greatest-salesman-in-the-world.pdf` | PDF · 124 págs | catálogo | *The Greatest Salesman in the World* (1968), completo: los diez pergaminos |
+| `ziglar-see-you-at-the-top.epub` | EPUB · 771 k caract. | catálogo | el primer intento fue un escaneo (448 imágenes, 7 bytes de texto) |
+| `duhigg-the-power-of-habit.pdf` | PDF · 387 págs | catálogo | — |
+| `duckworth-grit.epub` | EPUB · 643 k caract. | catálogo | *Grit: The Power of Passion and Perseverance* |
+
 ## Lo que falta y lo que hay que comprar
 
-- **Falta:** nada de la lista del 30 nov. La cuenta fina: la lista son **49 volúmenes** (varios
-  renglones traen dos o tres libros); **26 ya estaban** en la biblioteca y **23 entraron** aquí ese día.
-- **Compras legales:** 15 de los títulos nuevos tienen derechos y son copias de lectura. La lista,
-  con su orden, está en [`COMPRA.md`](../COMPRA.md) § «Estante 14».
+- **Falta:** nada. La lista del 30 nov son **49 volúmenes** (varios renglones traen dos o tres
+  libros); **26 ya estaban** en la biblioteca y **23 entraron** aquí ese día. La segunda tanda suma
+  **9 volúmenes más**, todos aquí: **32 libros nuevos** en el estante.
+- **Compras legales:** los derechos de la lista principal son copias de lectura; la lista, con su
+  orden, está en [`COMPRA.md`](../COMPRA.md) § «Estante 14».
 - **Sin ficha todavía:** las fichas de lectura (`fichas/`) cubren los 170 títulos viejos; los de
   este estante esperan su deep-read antes de tener ficha y aparecer en `fichas/TEMAS.md`.
 - **Regla de procedencia:** los ocho de dominio público (Aristóteles, Marco Aurelio, Séneca,

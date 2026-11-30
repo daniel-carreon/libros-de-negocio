@@ -90,3 +90,18 @@ El *Mom Test* (Fitzpatrick, ✅ en español) para la llamada de diagnóstico del
 | *Padre rico, padre pobre* | Robert Kiyosaki | Activ vs. pasivo para el alumno que nunca ha visto un balance | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=padre+rico+padre+pobre+kiyosaki) |
 | *Mindset* | Carol Dweck | Mentalidad fija contra mentalidad de crecimiento, con evidencia | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=mindset+carol+dweck) |
 | *El obstáculo es el camino* | Ryan Holiday | Estoicismo moderno: el complemento de *El ego es el enemigo* | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=el+obstaculo+es+el+camino+ryan+holiday) |
+
+**Segunda tanda (9 títulos, pedida aparte el 30 nov).** Los nueve tienen derechos y entraron como
+copias de lectura; son los del método: obrar, enfocar, persistir.
+
+| Libro | Autor | Por qué | ES | Buscar |
+|---|---|---|---|---|
+| *La guerra del arte* | Steven Pressfield | La resistencia con nombre propio; el más importante de la tanda y corto | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=la+guerra+del+arte+pressfield) |
+| *Responsabilidad extrema* | Jocko Willink | Liderazgo desde la responsabilidad total, contado en el campo | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=responsabilidad+extrema+jocko+willink) |
+| *Disciplina es libertad* | Jocko Willink | El manual corto de ejecución diaria; cita y rutina | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=disciplina+es+libertad+jocko+willink) |
+| *Esencialismo* | Greg McKeown | Decir no como palanca; el «una sola cosa» aplicado a la agenda | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=esencialismo+greg+mckeown) |
+| *Solo una cosa* | Gary Keller | La pregunta esencial y el efecto dominó; base del foco | ✅ existe (Aguilar) | [amazon.com.mx](https://www.amazon.com.mx/s?k=solo+una+cosa+gary+keller) |
+| *El vendedor más grande del mundo* | Og Mandino | Persistencia como oficio, en diez pergaminos; clásico de venta | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=el+vendedor+mas+grande+del+mundo+mandino) |
+| *Nos veremos en la cumbre* | Zig Ziglar | El puente directo con la clase del miércoles | ❔ | [amazon.com.mx](https://www.amazon.com.mx/s?k=nos+veremos+en+la+cumbre+zig+ziglar) |
+| *El poder de los hábitos* | Charles Duhigg | El mecanismo del hábito (señal, rutina, recompensa) con casos | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=el+poder+de+los+habitos+duhigg) |
+| *Grit* | Angela Duckworth | Perseverancia medida; la evidencia detrás de la persistencia | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=grit+angela+duckworth) |
