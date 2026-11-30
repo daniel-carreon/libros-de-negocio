@@ -65,3 +65,28 @@ Paul Graham «Do Things That Don't Scale» · Kevin Kelly «1,000 True Fans» ·
 ## Lo que el censo marca YA y no está en tu lista
 
 El *Mom Test* (Fitzpatrick, ✅ en español) para la llamada de diagnóstico del **18 nov**, y los playbooks oficiales de Acquisition.com, que reemplazan las copias de terceros que hoy usa el programa. Sin insistir: están aquí para cuando los quieras.
+
+## Estante 14 · Desarrollo personal (30 nov 2026)
+
+> El estante nació con los títulos de la lista del 30 nov que faltaban. Ocho son de dominio público y se
+> quedan tal cual: Aristóteles, Marco Aurelio, Séneca, Epicteto, Emerson, Thoreau, Wattles y A. Carnegie.
+> **Los quince de abajo tienen derechos: son copias de lectura**, igual que el resto de la biblioteca.
+> Compras las decides y las haces tú; las ediciones en español están **sin verificar** (❔) hasta abrir la ficha.
+
+| Libro | Autor | Por qué | ES | Buscar |
+|---|---|---|---|---|
+| *Psico-cibernética* | Maxwell Maltz | La mente como servomecanismo: el puente entre cibernética y desarrollo personal. Tu «si compras uno, que sea este» | ❔ | [amazon.com.mx](https://www.amazon.com.mx/s?k=psicocibernetica+maxwell+maltz) |
+| *El hombre en busca de sentido* | Viktor Frankl | Sentido como motor; el libro que sostiene el «rumbo» del producto | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=el+hombre+en+busca+de+sentido+frankl) |
+| *Los 7 hábitos de la gente altamente efectiva* | Stephen Covey | La línea entre hábito y carácter; base del sistema de hábitos | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=los+7+habitos+de+la+gente+altamente+efectiva) |
+| *Fluir (Flow)* | Mihaly Csikszentmihalyi | El estado del juego, medido: la ciencia detrás de tu Clash Royale | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=fluir+csikszentmihalyi) |
+| *Motivación y personalidad* | Abraham Maslow | La jerarquía y la autorrealización, de la fuente | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=motivacion+y+personalidad+maslow) |
+| *El poder del pensamiento positivo* | Norman Vincent Peale | El puente entre el Nuevo Pensamiento y la psicología del siglo XX | ❔ | [amazon.com.mx](https://www.amazon.com.mx/s?k=el+poder+del+pensamiento+positivo+peale) |
+| *Las cinco piezas más importantes del rompecabezas de la vida* | Jim Rohn | La filosofía personal como disciplina diaria; tu escuela de referencia | ❔ | [amazon.com.mx](https://www.amazon.com.mx/s?k=jim+rohn+five+major+pieces+life+puzzle) |
+| *Poder sin límites* | Tony Robbins | PNL y estado: la mecánica de la intervención en vivo | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=poder+sin+limites+tony+robbins) |
+| *Despierta al gigante interior* | Tony Robbins | La versión sistematizada de lo mismo, con el método de las preguntas | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=despierta+al+gigante+interior+robbins) |
+| *El secreto más extraño* | Earl Nightingale | El discurso que fundó la industria del audio de desarrollo personal | ❔ | [amazon.com.mx](https://www.amazon.com.mx/s?k=earl+nightingale+the+strangest+secret) |
+| *La auténtica felicidad* | Martin Seligman | La psicología positiva con datos: qué se puede medir de la felicidad | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=la+autentica+felicidad+seligman) |
+| *¡Tráguese ese sapo!* | Brian Tracy | Prioridad y arranque del día: el hábito más barato que paga renta | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=tráguese+ese+sapo+brian+tracy) |
+| *Padre rico, padre pobre* | Robert Kiyosaki | Activ vs. pasivo para el alumno que nunca ha visto un balance | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=padre+rico+padre+pobre+kiyosaki) |
+| *Mindset* | Carol Dweck | Mentalidad fija contra mentalidad de crecimiento, con evidencia | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=mindset+carol+dweck) |
+| *El obstáculo es el camino* | Ryan Holiday | Estoicismo moderno: el complemento de *El ego es el enemigo* | ✅ probable | [amazon.com.mx](https://www.amazon.com.mx/s?k=el+obstaculo+es+el+camino+ryan+holiday) |

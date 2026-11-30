@@ -27,6 +27,7 @@
 | `11-biografias/` | Elon Musk (EN pdf + Isaacson ES epub) |
 | `12-epistemologia-frontera/` | Deutsch (Beginning of Infinity), Kurzweil (Cómo se construye una mente ES epub, 16 oct) |
 | `13-historia-del-negocio/` | **Dominio público, 4 nov 2026** (cada uno con su `.txt`): Pacioli (trad. Geijsbeek 1914), Sheldon (Science of Successful Salesmanship 1906), Scott (Psychology of Advertising 1908), Taylor (Scientific Management 1911), Ford (My Life and Work 1922), Hopkins (Scientific Advertising 1923 + My Life in Advertising 1927). Línea del tiempo: [`HISTORIA.md`](../HISTORIA.md); lista de compra: [`COMPRA.md`](../COMPRA.md) |
+| `14-desarrollo-personal/` | **Nuevo, 30 nov 2026.** Mentalidad y desarrollo personal en el orden de la historia: estoicos y clásicos, los que se hicieron a sí mismos, la mente que crea riqueza, la psicología que entra al juego, la industria moderna. Los 26 títulos que ya vivían en `02`, `05`, `06`, `07`, `08`, `11` y `13` se apuntan en su [`INDICE.md`](14-desarrollo-personal/INDICE.md); no se movieron de estante. |
 
 Otros activos: `iman-17-books-transcript.txt` (raíz de libros/) · Almanaque Munger (2 EPUBs en
 `youtube/intel/wisdom/almanaque/`) · Expert Secrets 8020 (`accelerator/business-os-ht/expert-secrets-8020.md`).

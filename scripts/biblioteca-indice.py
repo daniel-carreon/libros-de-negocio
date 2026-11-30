@@ -32,6 +32,7 @@ DESCRIPCIONES = {
     "11-biografias": "Elon Musk, en inglés y en español.",
     "12-epistemologia-frontera": "Deutsch, Kurzweil.",
     "13-historia-del-negocio": "Dominio público en EE. UU. (1532 a 1928): Maquiavelo, Smith, Franklin, Babbage, Barnum, Conwell, Le Bon, Veblen, Pacioli, Sheldon, Scott, Taylor, Esenwein y Carnagey, A. Carnegie, Ford x2, Lippmann, Hopkins x2, Lefèvre, Bernays x2. Legal de publicar.",
+    "14-desarrollo-personal": "Mentalidad y desarrollo personal, en el orden de la historia (30 nov): la raíz estoica y clásica, los que se hicieron a sí mismos, la mente que crea riqueza, la psicología que entra al juego y la industria moderna. Los títulos que ya vivían en 06, 07, 08 y 13 se apuntan en su INDICE.md, no se mueven.",
 }
 
 LIBRO = re.compile(r"\.(pdf|epub|mobi|azw3|djvu)$", re.I)

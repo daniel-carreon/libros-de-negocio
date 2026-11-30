@@ -338,8 +338,44 @@ _Dominio público en EE. UU. (1532 a 1928): Maquiavelo, Smith, Franklin, Babbage
 | `veblen-the-theory-of-the-leisure-class-1899.epub` | EPUB | 290 KB |
 | `veblen-the-theory-of-the-leisure-class-1899.txt` | TXT | 657 KB |
 
+## 14-desarrollo-personal
+
+_Mentalidad y desarrollo personal, en el orden de la historia (30 nov): la raíz estoica y clásica, los que se hicieron a sí mismos, la mente que crea riqueza, la psicología que entra al juego y la industria moderna. Los títulos que ya vivían en 06, 07, 08 y 13 se apuntan en su INDICE.md, no se mueven._
+
+24 libros · 69.9 MB
+
+| Archivo | Formato | Peso |
+|---|---|---|
+| `INDICE.md` | MD | 10 KB |
+| `aristotle-nicomachean-ethics.pdf` | PDF | 1.4 MB |
+| `carnegie-the-gospel-of-wealth.pdf` | PDF | 6.9 MB |
+| `carnegie-the-gospel-of-wealth.txt` | TXT | 464 KB |
+| `covey-the-7-habits-of-highly-effective-people.pdf` | PDF | 1.6 MB |
+| `csikszentmihalyi-flow.pdf` | PDF | 2.3 MB |
+| `dweck-mindset.pdf` | PDF | 3.0 MB |
+| `emerson-self-reliance.pdf` | PDF | 2.5 MB |
+| `epictetus-enchiridion.pdf` | PDF | 5.1 MB |
+| `frankl-mans-search-for-meaning.pdf` | PDF | 765 KB |
+| `holiday-the-obstacle-is-the-way.pdf` | PDF | 5.5 MB |
+| `kiyosaki-rich-dad-poor-dad.pdf` | PDF | 804 KB |
+| `maltz-psycho-cybernetics.pdf` | PDF | 1.2 MB |
+| `marcus-aurelius-meditations.epub` | EPUB | 531 KB |
+| `marcus-aurelius-meditations.pdf` | PDF | 10.7 MB |
+| `marcus-aurelius-meditations.txt` | TXT | 369 KB |
+| `maslow-motivation-and-personality.pdf` | PDF | 8.0 MB |
+| `nightingale-the-strangest-secret.epub` | EPUB | 361 KB |
+| `peale-the-power-of-positive-thinking.pdf` | PDF | 314 KB |
+| `robbins-awaken-the-giant-within.epub` | EPUB | 676 KB |
+| `robbins-unlimited-power.pdf` | PDF | 716 KB |
+| `rohn-five-major-pieces-of-the-life-puzzle.pdf` | PDF | 1.6 MB |
+| `seligman-authentic-happiness.pdf` | PDF | 3.6 MB |
+| `seneca-letters-from-a-stoic.pdf` | PDF | 2.4 MB |
+| `thoreau-walden.epub` | EPUB | 949 KB |
+| `tracy-eat-that-frog.pdf` | PDF | 8.2 MB |
+| `wattles-the-science-of-getting-rich.epub` | EPUB | 85 KB |
+
 ## Resumen
 
-- **177 libros** en 13 estantes.
-- **961.8 MB** en total (sin el zip de libro+audio de 477 MB).
+- **201 libros** en 14 estantes.
+- **1031.7 MB** en total (sin el zip de libro+audio de 477 MB).
 - Los archivos que Arbrain entrega en la app son otros: `entregados/`.
