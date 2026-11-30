@@ -67,5 +67,6 @@ tanda "Biblioteca: riqueza y cuerpo" biblioteca/05-riqueza-inversion biblioteca/
 tanda "Biblioteca: biografías y frontera" \
   biblioteca/11-biografias biblioteca/12-epistemologia-frontera
 tanda "Biblioteca: historia del negocio (dominio público)" biblioteca/13-historia-del-negocio
+tanda "Biblioteca: desarrollo personal" biblioteca/14-desarrollo-personal
 
 di "=== fin: $(git log --oneline -1) ==="
