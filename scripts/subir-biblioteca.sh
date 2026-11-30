@@ -69,4 +69,11 @@ tanda "Biblioteca: biografías y frontera" \
 tanda "Biblioteca: historia del negocio (dominio público)" biblioteca/13-historia-del-negocio
 tanda "Biblioteca: desarrollo personal" biblioteca/14-desarrollo-personal
 
+# Si el trabajo ya estaba commiteado de antes, todas las tandas dicen «sin cambios» y nunca se
+# intenta el push. Este cierre empuja lo que falte.
+if [ -n "$(git log --oneline origin/main..HEAD 2>/dev/null)" ]; then
+  di "hay commits locales sin subir; empujando"
+  empujar || di "PUSH FINAL FALLÓ"
+fi
+
 di "=== fin: $(git log --oneline -1) ==="
